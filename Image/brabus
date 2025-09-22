@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<htlm lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>Web blog</title>
+    </head>
+    <body>
+        <!--bagian atas-->
+        <header>
+            <h1>BRABUS 900 ROCKET EDITION</h1>
+        </header>
+        <!--menu navigasi-->
+        <nav>
+            <table border="1" cellspacing="0" cellpadding="8">
+                <tr>
+                    <td><a href="#profil">profil</a></td>
+                    <td><a href="#desain">desain dan interior</a></td>
+                    <td><a href="#kekuatan">kekuatan dan suara</a></td>
+                    <td><a href="#interior">interior dan kemewahan</a></td>
+                    <td><a href="#galeri">galeri</a></td>
+                </tr>
+            </table>
+        </nav>
+
+        <!--konten utama-->
+        <main>
+            <!--bagian profil-->
+            <section id="profil">
+                <h2>profil brabus</h2>
+                <p align="justify">
+                    Selama beberapa dekade, label 'BRABUS Rocket' telah melambangkan tenaga tanpa kompromi dan kemampuan tingkat lanjut.
+                    Dengan BRABUS 900 Rocket Edition, kami memperluas program produk Rocket kami dengan memadukan performa supercar siap pakai 
+                    di lintasan balap dengan ruang dan kepraktisan Mercedes-Benz G-Class khas BRABUS. Berbasis Mercedes-AMG G 63, SUV sport ini
+                    mendefinisikan ulang jajaran supercar BRABUS teratas. Dilengkapi dengan konsep peningkatan aerodinamis Widestar yang baru
+                    dikembangkan, velg aero-disc 24 inci, sistem knalpot sport dengan katup, interior BRABUS Masterpiece yang istimewa dan
+                    dipesan khusus, serta performa mutakhir terbaru berkat mesin V8 twin-turbocharged BRABUS 900 4,5 liter yang menghasilkan 
+                    tenaga 662 kW / 900 hp, BRABUS 900 Rocket Edition siap untuk diluncurkan!
+                    <br>
+                    informasi detail tentang brabus 900 rocket edition silahkan
+                    <a href="https://www.brabus.com/en-int/cars/supercars/brabus-900-gROCKET.html" target="_blank">disini</a>
+                    <br><a href="#top">kembali ke atas</a>
+                </p>
+                </section>
+            <!--bagian desain dan interior-->
+            <section id="desain">
+                <h2>desain dan interior</h2>
+                <p align="justify">
+                    Mendefinisikan tampilan berani dari BRABUS 900 Rocket Edition yang baru, varian yang baru dikembangkan khusus dari konsep eksterior khas BRABUS Widestar.
+                    Dirancang tidak hanya untuk memberikan SUV ini tampilan yang lebih atletis tetapi juga aerodinamika hyperspace-nya, desain yang dirancang khusus ini menampilkan spoiler 
+                    depan karbon khusus yang disempurnakan dengan flap samping khusus yang mengubah wajah ikonis mobil sekaligus mengurangi daya angkat as roda depan pada kecepatan 
+                    yang sangat tinggi, yang pada gilirannya menghasilkan stabilitas pengendalian yang sempurna. Di bagian belakang, sayap yang sporty dan terpasang di atap 
+                    serta diffuser khusus memaksimalkan potensi aerodinamis penuh dari BRABUS 900 yang baru.
+                    <br>
+                    informasi detail tentang desain dan interior brabus 900 rocket edition silahkan
+                    <a href="https://www.brabus.com/en-int/cars/supercars/brabus-900-gROCKET.html" target="_blank">disini</a>
+                    <br><a href="#top">kembali ke atas</a>
+                </p>
+                </section>
+                <!--bagian kekuatan dan suara-->
+            <section id="kekuatan">
+                <h2>kekuatan dan suara</h2>
+                <p align="justify">
+                    Siap diluncurkan – Kencangkan sabuk pengaman dan hitung mundur pun dimulai. BRABUS 900 Rocket Edition berada di kelasnya sendiri;
+                    mewujudkan semangat supercar modern. Kombinasi sempurna antara penyaluran daya optimal dan daya tahan sempurna. 
+                    Mobil ini bagaikan pesawat luar angkasa – dan yakinlah, bukan hanya tampilannya yang seperti pesawat luar angkasa. Di balik kap mesinnya yang 
+                    sepenuhnya berbahan karbon, mesin khas BRABUS 900 ROCKET V8 4,5 liter twin-turbo yang dipadukan dengan turbocharger performa tinggi menghasilkan 
+                    tenaga 662 kW/900 hp, menghasilkan tenaga yang luar biasa. Dengan kapasitas mesin yang jauh lebih besar dan torsi 1.250 Nm** yang disalurkan melalui
+                    transmisi otomatis sembilan percepatan, SUV super sport berpenggerak semua roda ini mampu berakselerasi dari 0 hingga 100 km/jam hanya dalam 3,7 detik.
+                    Kecepatan tertingginya dibatasi secara elektronik hingga 280 km/jam.
+                    <br>
+                    informasi detail tentang kekuatan dan suara brabus 900 rocket edition silahkan
+                    <a href="https://www.brabus.com/en-int/cars/supercars/brabus-900-gROCKET.html" target="_blank">disini</a>
+                    <br><a href="#top">kembali ke atas</a>
+                </p>
+                </section>
+               <!--bagian kekuatan dan suara-->
+            <section id="interior">
+                <h2>interior dan kemewahan</h2>
+                <p align="justify">
+                    Keberuntungan berpihak pada yang berani – sebagaimana ditunjukkan oleh emblem belakang berbingkai merah; para ahli kami mengembangkan interior 
+                    BRABUS Masterpiece yang sepenuhnya dibuat tangan dan dirancang khusus untuk model baru ini agar sesuai dengan tampilannya yang sporty dan 
+                    bertenaga serta performanya yang tanpa kompromi. Disempurnakan hingga detail terkecil, desain kulit hitamnya memukau dengan sentuhan akhir 
+                    yang sempurna, lengkap dengan jahitan berbentuk lambang yang diaplikasikan dengan presisi tinggi pada jok, elemen trim, dan ruang kaki, yang 
+                    juga dilapisi kulit terbaik. Jahitan dekoratif berwarna yang sangat presisi menambah kontras yang menarik. Unik untuk varian yang dicat 
+                    "Stealth Grey", kontrol ini dan semua kontrolnya memiliki sentuhan akhir yang senada dengan warna kendaraan. 
+                    Jahitan atas pada BRABUS 900 ROCKET Edition dalam warna "Signature Black" menampilkan benang merah. Semua 216 elemen kokpit mulai dari 
+                    sakelar hingga penutup speaker dan ventilasi udara serta semua trim dan pegangan menampilkan kaca khas "ROCKET RED" sehingga Anda dapat 
+                    benar-benar merasa seperti di rumah sendiri saat melintasi stratosfer.
+                    <br>
+                    informasi detail tentang interior dan kemewahan brabus 900 rocket edition silahkan
+                    <a href="https://www.brabus.com/en-int/cars/supercars/brabus-900-gROCKET.html" target="_blank">disini</a>
+                    <br><a href="#top">kembali ke atas</a>
+                </p>
+                </section> 
+                <!--bagian galeri-->
+                <section id="galeri">
+                    <h2>galeri</h2>
+                    <p align="justify">
+                        Berikut beberapa foto tentang BRABUS 900 ROCKET EDITION
+                        <br>BRABUS 900 ROCKET EDITION
+                        
+                        <br><a href="#top">kembali ke atas</a>
+                    </p>
+                    </section>
+
+                <!--bagian email-->
+                <section>
+                    <form>
+                        <br>
+                        <h1>
+                            silahkan isi data anda disini 
+                        </h1>
+                        nama    :<input type="text" name="tnama"><br>
+                        email   :<input type="email" name="temail">
+                        <input type="submit" value="kirim">
+                        <br>
+                    </form>
+                </section>
+
+        </main>
+        <!--bagian bawah-->
+        <footer style="text-align: center;">
+            <p>&copy; 2025 Farel Achmad Caesario. All rights reserved.</p>
+      </footer>
+            </body>
+        </html>
+    </body>
+</html>
